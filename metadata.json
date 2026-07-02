@@ -1,0 +1,6 @@
+{
+  "name": "Aero Elite Electronics",
+  "description": "Enterprise-grade luxury consumer electronics and high-performance computing systems boutique, featuring premium titanium casings, custom liquid setups, and real-time AI-assisted concierge services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
